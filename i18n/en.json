@@ -1,0 +1,4 @@
+{
+  "tooltip.active": "Lid awake active — closing the lid will not suspend (click to restore normal suspend)",
+  "tooltip.inactive": "Lid suspend normal — click to stay awake when closing the lid"
+}

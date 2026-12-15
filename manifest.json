@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "lobbyboy.lid-awake",
+  "name": "Lid Awake",
+  "version": "1.0.0",
+  "author": "lobbyboy",
+  "description": "Toggle preventing laptop suspend when closing the lid",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Lid Awake",
+    "description": "Keep laptop awake when the lid is closed",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "centerBegin"
+  }
+}
