@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "id": "lobbyboy.lid-awake",
   "name": "Lid Awake",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "author": "lobbyboy",
-  "description": "Toggle preventing laptop suspend when closing the lid",
+  "description": "Smart toggle preventing laptop suspend on lid close, with Bluetooth audio auto-awake, battery guard, and timer",
   "kinds": ["bar-widget"],
   "entryPoints": { "barWidget": "BarWidget.qml" },
   "barWidget": {
     "displayName": "Lid Awake",
-    "description": "Keep laptop awake when the lid is closed",
+    "description": "Keep laptop awake when the lid is closed, with Bluetooth audio auto-awake, battery guard, and timer",
     "category": "Tools",
     "allowMultiple": false,
     "defaultSection": "centerBegin"
